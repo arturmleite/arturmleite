@@ -1,136 +1,129 @@
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — desenvolvimento de software e ciência de dados" />
-</div>
 
-<div align="center">
-  <a href="https://github.com/arturmleite?tab=repositories">REPOSITÓRIOS</a>
-  &nbsp;·&nbsp;
-  <a href="#projetos-em-destaque">PROJETOS</a>
-  &nbsp;·&nbsp;
-  <a href="#pesquisa-e-conquistas">PESQUISA</a>
-  &nbsp;·&nbsp;
-  <a href="#contato">CONTATO</a>
+<img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — Software Engineering, Data & AI" />
+
+<p>
+  <a href="https://github.com/arturmleite?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" /></a>
+  <a href="#featured-work"><img src="https://img.shields.io/badge/FEATURED_WORK-0D1117?style=for-the-badge&logo=githubsponsors&logoColor=39D0D8" alt="Featured work" /></a>
+  <a href="#research--achievements"><img src="https://img.shields.io/badge/RESEARCH-0D1117?style=for-the-badge&logo=googlescholar&logoColor=58A6FF" alt="Research" /></a>
+</p>
+
 </div>
 
 ---
 
-## Perfil
+## About
 
-Sou **Técnico em Informática formado**, com interesse em engenharia de software e na aplicação de tecnologia para resolver problemas reais. Minha trajetória começou com lógica de programação e desenvolvimento em **Java**, e hoje também direciono meus estudos para **Ciência de Dados, Inteligência Artificial e Machine Learning**.
+I’m **Artur Leite**, an IT Technician graduate interested in building useful software and understanding the data behind it. My current direction combines **software engineering, data science and artificial intelligence**.
 
-Valorizo fundamentos sólidos, código legível, resolução estruturada de problemas e aprendizado contínuo. Gosto de transformar conceitos em projetos práticos e de entender não apenas como uma solução funciona, mas também por que ela foi construída daquela maneira.
+I have an academic foundation in programming with Java and object-oriented concepts. I’m currently expanding my knowledge in Python, data analysis, machine learning and AI. I value readable code, structured problem-solving and continuous learning.
 
-- **Formação:** Técnico em Informática.
-- **Base demonstrada em repositórios públicos:** Java e programação orientada a objetos.
-- **Em aprofundamento:** Python, análise de dados, estatística e fundamentos de Machine Learning.
-- **Experiências acadêmicas:** duas maratonas de programação no evento SETC e coautoria de publicação científica no IFMG com Ciência.
+- **Education:** Technical degree in Information Technology.
+- **Programming practice:** Java projects and programming fundamentals.
+- **Academic experience:** two programming marathons at the SETC event.
+- **Research:** co-authored publication in the *IFMG com Ciência* journal.
 
-## Projetos em destaque
+## Tech stack & learning path
+
+The distinction below is intentional: tools used in public repositories are separated from technologies explored in academic activities and current studies.
+
+| Focus | Technologies | Status |
+|---|---|---|
+| Programming | Java | **Used in public projects** |
+| Development fundamentals | Object-oriented programming, control flow, Git, GitHub | **Practiced** |
+| Academic exposure | JavaScript, React, MySQL | **Explored in coursework** |
+| Data & AI | Python, Pandas, NumPy, statistics | **Currently studying** |
+| Next learning track | Scikit-learn, Machine Learning, AI | **Building foundations** |
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>01 / Pet Virtual em Java</h3>
-        <p>Aplicação de terminal inspirada em um pet virtual. O usuário informa o nome do pet e escolhe ações para alimentar, colocar para dormir ou brincar.</p>
-        <p><strong>Implementação:</strong> estado de energia inicial, limites mínimo e máximo, métodos para cada ação, encapsulamento e menu iterativo com <code>do-while</code> e <code>switch</code>.</p>
-        <p><sub>Java · POO · Console</sub></p>
-        <a href="https://github.com/arturmleite/pet-virtual-java">VER REPOSITÓRIO ↗</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/arturmleite/pet-virtual-java/blob/main/tomagochiulianio/src/tamagochiuliano.java">VER CÓDIGO ↗</a>
-      </td>
-      <td width="50%" valign="top">
-        <h3>02 / Jogo de Adivinhação</h3>
-        <p>Jogo de terminal no qual o programa sorteia um número de 1 a 100 e orienta o jogador com dicas de maior ou menor até acertar.</p>
-        <p><strong>Implementação:</strong> geração de número aleatório, leitura de entrada, contagem de tentativas e fluxo condicional dentro de um laço.</p>
-        <p><sub>Java · Random · Scanner</sub></p>
-        <a href="https://github.com/arturmleite/palpite-java">VER REPOSITÓRIO ↗</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/arturmleite/palpite-java/blob/main/Main.java">VER CÓDIGO ↗</a>
-      </td>
-    </tr>
-  </table>
+  <img src="https://skillicons.dev/icons?i=java,git,github&theme=dark" alt="Java, Git and GitHub" />
+  <br />
+  <sub>Currently exploring Python and the data science ecosystem — not presented as professional experience.</sub>
 </div>
 
+## Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Pet Virtual · Java</h3>
+      <p>A terminal-based virtual pet. Users name their pet and choose actions to feed it, let it sleep or play, while monitoring its energy.</p>
+      <p><strong>Core concepts</strong><br />Classes, objects, methods, state management, encapsulation, <code>switch</code> and <code>do-while</code>.</p>
+      <p><sub>Java · OOP · CLI</sub></p>
+      <a href="https://github.com/arturmleite/pet-virtual-java">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Number Guessing Game · Java</h3>
+      <p>A command-line game that generates a number between 1 and 100 and guides the player with higher-or-lower hints until the correct guess.</p>
+      <p><strong>Core concepts</strong><br />Random number generation, user input, conditional logic, loops and attempt counting.</p>
+      <p><sub>Java · Random · Scanner</sub></p>
+      <a href="https://github.com/arturmleite/palpite-java">Explore repository →</a>
+    </td>
+  </tr>
+</table>
+
 <details>
-  <summary><strong>Explorar exercícios de fundamentos em Java</strong></summary>
+  <summary><strong>More Java practice repositories</strong></summary>
 
-  **Estruturas sequenciais**
-  - [Exercícios sequenciais](https://github.com/arturmleite/exercises-sequential-structures)
-  - [Formatação e dados de produtos](https://github.com/arturmleite/products)
-  - [Funções matemáticas](https://github.com/arturmleite/math-functions)
-  - [Comandos de atribuição](https://github.com/arturmleite/attribute-commands)
+  **Sequential structures**
+  - [Sequential structure exercises](https://github.com/arturmleite/exercises-sequential-structures)
+  - [Product data and formatting](https://github.com/arturmleite/products)
+  - [Mathematical functions](https://github.com/arturmleite/math-functions)
+  - [Assignment commands](https://github.com/arturmleite/attribute-commands)
 
-  **Estruturas condicionais**
-  - [If e else](https://github.com/arturmleite/exercises-if-else)
-  - [Cláusulas if](https://github.com/arturmleite/conditionals-if-clauses)
-  - [Operador ternário](https://github.com/arturmleite/condicional-ternaria)
+  **Conditional structures**
+  - [If / else exercises](https://github.com/arturmleite/exercises-if-else)
+  - [If clauses](https://github.com/arturmleite/conditionals-if-clauses)
+  - [Ternary conditional](https://github.com/arturmleite/condicional-ternaria)
   - [Switch case](https://github.com/arturmleite/optional-sintaxe)
 
-  **Estruturas de repetição**
-  - [Estrutura while](https://github.com/arturmleite/exercises-structure-while)
-  - [Estruturas repetitivas](https://github.com/arturmleite/repetitive-structure-while)
+  **Repetition structures**
+  - [While exercises](https://github.com/arturmleite/exercises-structure-while)
+  - [Repetitive structures](https://github.com/arturmleite/repetitive-structure-while)
 </details>
 
-## Stack & aprendizado
+## Research & achievements
 
-A separação abaixo evita confundir tecnologias presentes nos repositórios com ferramentas em fase de estudo.
-
-| Área | Tecnologias | Contexto |
-|---|---|---|
-| **Programação** | Java | Linguagem identificada nos projetos públicos |
-| **Desenvolvimento** | POO, Git e GitHub | Prática em exercícios e projetos versionados |
-| **Contato acadêmico** | JavaScript, React, MySQL | Tecnologias já exploradas em atividades práticas |
-| **Estudos atuais** | Python, estatística e análise de dados | Trilha de aprofundamento |
-| **Próximo passo** | Machine Learning e IA | Fundamentos em desenvolvimento |
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,git,github,python&theme=dark" alt="Java, Git, GitHub e Python" />
-</p>
-
-<sub>Java é a tecnologia comprovada pelos repositórios públicos destacados. Python aparece como foco de estudo, não como experiência profissional consolidada.</sub>
-
-## Pesquisa e conquistas
-
-### Publicação científica · IFMG com Ciência
+### Published research · IFMG com Ciência
 
 **Jogo das Tartarugas: Gamificação e Cultura Oceânica**
 
-Coautoria de artigo publicado na revista *IFMG com Ciência*. O trabalho explora a gamificação como recurso para educação e conscientização sobre a cultura oceânica, aproximando tecnologia, aprendizagem e impacto social.
+Co-authored scientific article published in the *IFMG com Ciência* journal. The work explores gamification as an educational resource for ocean literacy, connecting technology, learning and social impact.
 
-<div align="center">
+<p align="center">
   <a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">
-    <img src="https://img.shields.io/badge/IFMG%20COM%20CI%C3%8ANCIA-LER%20PUBLICA%C3%87%C3%83O-1F6FEB?style=for-the-badge&labelColor=161B22" alt="Ler artigo publicado no IFMG com Ciência" />
+    <img src="https://img.shields.io/badge/READ_THE_PUBLICATION-161B22?style=for-the-badge&logo=readthedocs&logoColor=39D0D8" alt="Read the scientific publication" />
   </a>
-</div>
+</p>
 
-### Maratonas de programação · SETC
+### Programming competitions · SETC
 
-Participação em **duas maratonas de programação** durante o evento SETC — experiências acadêmicas voltadas à lógica, resolução de problemas e desenvolvimento de soluções sob desafios de programação.
+Participated in **two programming marathons** at the SETC event — academic experiences focused on logical reasoning, problem-solving and developing solutions under programming challenges.
 
-## Atividade no GitHub
-
-Este perfil utiliza um cartão SVG gerado pelo **GitHub Actions** e armazenado neste próprio repositório. A geração ocorre diariamente e também pode ser iniciada manualmente.
+## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/arturmleite/arturmleite/actions/workflows/update-stats.yml">
-    <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="Resumo de estatísticas públicas do GitHub" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=arturmleite&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=39D0D8&rank_icon=github" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturmleite&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&langs_count=6" height="165" alt="Most used languages" />
 </div>
 
-<sub>O gráfico nativo de contribuições do GitHub também pode ser consultado diretamente no perfil. As estatísticas refletem apenas os dados públicos disponibilizados pelo GitHub.</sub>
+<p align="center">
+  <sub>Statistics are provided by a third-party service and may be temporarily unavailable. Language distribution reflects repository contents, not proficiency.</sub>
+</p>
 
-## Contato
+## Connect
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/arturmleite">
-    <img src="https://img.shields.io/badge/GitHub-Artur%20Leite-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de Artur Leite no GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-arturmleite-161B22?style=for-the-badge&logo=github&logoColor=F0F6FC" alt="GitHub profile" />
   </a>
-</div>
+  <a href="mailto:arthurleite3232@icloud.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-161B22?style=for-the-badge&logo=maildotru&logoColor=58A6FF" alt="Email Artur" />
+  </a>
+</p>
 
 ---
 
 <div align="center">
-  <sub>Construindo com consistência. Aprendendo com cada projeto. Evoluindo com propósito.</sub>
+  <sub>Building with intention. Learning through practice. Turning ideas into working software.</sub>
 </div>
