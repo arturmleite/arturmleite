@@ -10,6 +10,8 @@
   <a href="#github-analytics">GITHUB ANALYTICS</a>
 </p>
 
+<a href="https://arturmleite.github.io/">Personal portfolio ↗</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/arturmleite?tab=repositories">Explore repositories ↗</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="mailto:arthurleite3232@icloud.com">Contact ↗</a>
