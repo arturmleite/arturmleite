@@ -11,8 +11,6 @@
 
 <a href="https://arturmleite.github.io/arturmleite/">Personal portfolio ↗</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/arturmleite?tab=repositories">Explore repositories ↗</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="mailto:arturleite.dev@gmail.com">Contact ↗</a>
 
 </div>
