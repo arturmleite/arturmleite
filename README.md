@@ -1,72 +1,56 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B132B,50:1C2541,100:3A506B&text=Artur%20Leite&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Ci%C3%AAncia%20de%20Dados&descAlignY=60&descSize=16" width="100%" alt="Artur Leite" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B132B,50:1C2541,100:3A506B&text=Artur%20Leite&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Java%20%7C%20Ci%C3%AAncia%20de%20Dados%20%7C%20Machine%20Learning&descAlignY=60&descSize=16" width="100%" alt="Artur Leite: Java, Ciência de Dados e Machine Learning" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Desenvolvimento+de+software+com+prop%C3%B3sito;Explorando+o+universo+dos+dados;Aprendizado+cont%C3%ADnuo+e+resolu%C3%A7%C3%A3o+de+problemas" alt="Apresentação animada" />
-</div>
+## 👋 Olá, eu sou o Artur
 
----
+Sou **Técnico em Informática**, com trajetória iniciada em **Java e Spring Boot**, e hoje direciono meus estudos para **Ciência de Dados e Machine Learning**. Quero usar tecnologia e dados para resolver problemas reais.
 
-## Sobre mim
+- 🎯 **Busco** oportunidades em desenvolvimento de software, análise de dados e aplicações de Machine Learning.
+- 📚 **Estudo agora** Python, estatística, análise e visualização de dados e fundamentos de Machine Learning.
+- 📄 **Sou coautor** de um artigo científico publicado na revista *IFMG com Ciência*.
+- 🏁 **Participei** de duas maratonas de programação no evento da SETC.
 
-Sou **Técnico em Informática formado**, interessado em construir soluções tecnológicas úteis e compreender como a tecnologia e os dados podem resolver problemas reais.
+## 🚀 Projetos
 
-Minha trajetória começou com o desenvolvimento de software, especialmente no ecossistema **Java e Spring Boot**. Atualmente, estou direcionando meus estudos para **Ciência de Dados e Machine Learning**, buscando ampliar meus conhecimentos e acompanhar as ferramentas utilizadas pelo mercado.
+| Projeto | O que faz | O que pratiquei |
+| :--- | :--- | :--- |
+| [**Tamagotchi em Java**](https://github.com/arturmleite/pet-virtual-java) | Pet virtual no terminal: alimentar, dormir e brincar, com energia de 0 a 100 | Classes, encapsulamento, métodos, `switch` e `do-while` |
+| [**Jogo de Adivinhação**](https://github.com/arturmleite/palpite-java) | Descubra um número de 1 a 100 com dicas de maior ou menor | `Random`, `Scanner`, laços e condicionais |
 
-- 🎓 Técnico em Informática — formado.
-- 🧠 Interesse em Ciência de Dados e Machine Learning.
-- 💻 Estudos em desenvolvimento de software e programação.
-- 🏁 Participação em duas maratonas de programação no evento da SETC.
-- 📄 Coautor de artigo científico publicado na revista IFMG com Ciência.
+<details>
+<summary><strong>📂 Exercícios de fundamentos em Java</strong></summary>
+<br>
 
-## Tecnologias
+- **Estruturas sequenciais:** [sequenciais](https://github.com/arturmleite/exercises-sequential-structures) · [formatação de dados](https://github.com/arturmleite/products) · [funções matemáticas](https://github.com/arturmleite/math-functions) · [atribuições](https://github.com/arturmleite/attribute-commands)
+- **Condicionais:** [if e else](https://github.com/arturmleite/exercises-if-else) · [if](https://github.com/arturmleite/conditionals-if-clauses) · [ternário](https://github.com/arturmleite/condicional-ternaria) · [switch case](https://github.com/arturmleite/optional-sintaxe)
+- **Repetição:** [while](https://github.com/arturmleite/exercises-structure-while) · [estruturas repetitivas](https://github.com/arturmleite/repetitive-structure-while)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,react,mysql,git,github,vscode&perline=5" alt="Tecnologias" />
-</div>
+</details>
 
-**Foco atual de aprendizagem:** Python, análise de dados, estatística, visualização de dados e fundamentos de Machine Learning.
+## 🔬 Publicação científica
 
-> As tecnologias apresentadas representam ferramentas com as quais estudo ou tive contato em projetos acadêmicos e práticos.
+### [Jogo das Tartarugas: Gamificação e Cultura Oceânica](https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica)
 
-## Projetos e experiências em destaque
+Artigo em coautoria, publicado na revista *IFMG com Ciência*, sobre o uso da gamificação como ferramenta de educação e conscientização sobre a cultura oceânica.
 
-### 📄 Publicação científica
+## 🛠️ Tecnologias
 
-**Jogo das Tartarugas: Gamificação e Cultura Oceânica**
+**Base**
 
-Artigo publicado na revista *IFMG com Ciência*, abordando o uso da gamificação como ferramenta de educação e conscientização sobre a cultura oceânica.
+<img src="https://skillicons.dev/icons?i=java,spring,git,github,vscode" alt="Java, Spring, Git, GitHub e VS Code" />
 
-[**Acessar publicação científica →**](https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica)
+**Também já estudei**
 
-### 🏆 Maratonas de programação
+<img src="https://skillicons.dev/icons?i=js,react,mysql" alt="JavaScript, React e MySQL" />
 
-Participei de duas maratonas de programação durante o evento da **SETC**.
+**Em estudo**
 
-Essas experiências contribuíram para o desenvolvimento do raciocínio lógico, da resolução de problemas e da colaboração em equipe.
+<img src="https://skillicons.dev/icons?i=py" alt="Python" />
 
-## Objetivo profissional
+<!-- CONTATO: troque SEU-USUARIO e SEU-EMAIL e apague esta linha e a linha com o fechamento do comentário.
 
-Busco oportunidades para aprender, colaborar com equipes de tecnologia e contribuir para o desenvolvimento de soluções reais.
+## 📫 Contato
 
-Tenho interesse especial em desenvolvimento de software, análise de dados e aplicações de Machine Learning.
-
-## Contato
-
-<div align="center">
-  <a href="https://github.com/arturmleite">
-    <img src="https://img.shields.io/badge/GitHub-arturmleite-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arturmleite&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturmleite&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
-</div>
-
-<div align="center">
-  <sub>Transformando conhecimento em soluções e ideias em projetos.</sub>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
