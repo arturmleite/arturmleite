@@ -43,29 +43,6 @@ Acredito em uma evolução profissional baseada em fundamentos sólidos, prátic
 - 🏁 **Experiências:** participação em duas maratonas de programação durante a SETC.
 - 📚 **Produção acadêmica:** coautoria de artigo publicado na revista *IFMG com Ciência*.
 
-## 🚀 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐢 Tamagotchi em Java</h3>
-      <p>Pet virtual executado no terminal, com ações de alimentação, descanso e brincadeira, além de gerenciamento de energia.</p>
-      <p><strong>Conceitos:</strong> classes, encapsulamento, métodos, estruturas condicionais e laços.</p>
-      <a href="https://github.com/arturmleite/pet-virtual-java">
-        <img src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-161B22?style=for-the-badge&logo=github" alt="Ver repositório Tamagotchi" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Jogo de Adivinhação</h3>
-      <p>Jogo de terminal em que a pessoa tenta descobrir um número entre 1 e 100, recebendo dicas para orientar cada tentativa.</p>
-      <p><strong>Conceitos:</strong> geração aleatória, entrada de dados, condicionais e repetição.</p>
-      <a href="https://github.com/arturmleite/palpite-java">
-        <img src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-161B22?style=for-the-badge&logo=github" alt="Ver repositório Jogo de Adivinhação" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 <details>
   <summary><strong>📂 Ver exercícios de fundamentos em Java</strong></summary>
 
@@ -141,8 +118,18 @@ Quero integrar equipes nas quais possa contribuir, aprender com desafios reais e
 
 <div align="center">
   <h3>📈 GitHub em números</h3>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arturmleite&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true" alt="Estatísticas do GitHub de Artur" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturmleite&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Linguagens mais utilizadas nos repositórios públicos" />
+
+  <img
+    height="170"
+    src="https://github-stats-extended.vercel.app/api?username=arturmleite&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
+    alt="Estatísticas do GitHub de Artur"
+  />
+
+  <img
+    height="170"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=arturmleite&layout=compact&hide_border=true&theme=github_dark&langs_count=8"
+    alt="Linguagens mais utilizadas"
+  />
 </div>
 
 <div align="center">
