@@ -3,96 +3,84 @@
 <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — Software, Data and AI" />
 
 <p>
-  <a href="#about">ABOUT</a> &nbsp;·&nbsp;
-  <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
-  <a href="#research--achievements">RESEARCH</a> &nbsp;·&nbsp;
-  <a href="#github-analytics">GITHUB ANALYTICS</a>
+  <a href="https://arturmleite.github.io/arturmleite/">PORTFÓLIO</a>
+  &nbsp;·&nbsp;
+  <a href="#sobre-mim">SOBRE</a>
+  &nbsp;·&nbsp;
+  <a href="#tecnologias-e-estudos">TECNOLOGIAS</a>
+  &nbsp;·&nbsp;
+  <a href="#pesquisa-e-conquistas">PESQUISA</a>
+  &nbsp;·&nbsp;
+  <a href="#contato">CONTATO</a>
 </p>
 
-<a href="https://arturmleite.github.io/arturmleite/">Personal portfolio ↗</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:arturleite.dev@gmail.com">Contact ↗</a>
+<a href="https://github.com/arturmleite">
+  <img src="https://img.shields.io/badge/GitHub-arturmleite-181717?style=for-the-badge&logo=github" alt="GitHub @arturmleite" />
+</a>
+<a href="mailto:arturleite.dev@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-0A7B55?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail de contato" />
+</a>
 
 </div>
 
 ---
 
-## About
+## Sobre mim
 
-I'm **Artur Leite**, an **IT Technician graduate** building a path across software development, data science and artificial intelligence.
+Olá! Eu sou **Artur Leite**, formado como **Técnico em Informática** e interessado em desenvolvimento de software, dados e inteligência artificial.
 
-I'm building my foundation in software development and programming fundamentals. I'm also expanding my knowledge of Python, data analysis and machine learning through ongoing study.
+Estou construindo minha base em programação por meio de estudo contínuo e prática. Tenho explorado principalmente Java e fundamentos de desenvolvimento, enquanto amplio meus conhecimentos em Python, análise de dados e machine learning.
 
-I value practical learning, readable code and understanding the reasoning behind a solution — not just getting it to run.
+Acredito em aprender com consistência, escrever código claro e entender o problema antes de buscar uma solução.
 
-> **Build a strong foundation. Explore with curiosity. Turn knowledge into useful software.**
+## Tecnologias e estudos
 
-## Toolkit
+| Em prática | Em aprendizado |
+|:--|:--|
+| **Java** · **Git** · **GitHub** | **Python** · **Análise de dados** · **Machine learning** |
 
-The distinction below reflects my public projects and current learning — not professional certifications or claims of advanced proficiency.
+> Esta seção representa meu momento atual de aprendizado, não uma lista de certificações ou níveis profissionais.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Pesquisa e conquistas
 
-### Practiced in public projects
-
-**Java** &nbsp;·&nbsp; **Git** &nbsp;·&nbsp; **GitHub**
-
-- **Java** — object-oriented programming, console applications and core logic.
-- **Git & GitHub** — version control and public repositories.
-
-</td>
-<td width="50%" valign="top">
-
-### Currently studying
-
-**Python** &nbsp;·&nbsp; **Data analysis** &nbsp;·&nbsp; **Machine learning**
-
-- **Python** — expanding programming practice.
-- **Data analysis** — learning to explore and interpret datasets.
-- **Machine learning** — studying core concepts and applications.
-
-</td>
-</tr>
-</table>
-
-## Research & achievements
-
-### Published scientific article
+### Publicação
 
 **Jogo das Tartarugas: Gamificação e Cultura Oceânica frente às Mudanças Climáticas**
 
-Co-authored article published in *IFMG com Ciência* in May 2026. The work connects gamification, ocean literacy and environmental education.
+Artigo em coautoria publicado na *IFMG com Ciência*, em maio de 2026. O trabalho relaciona gamificação, cultura oceânica e educação ambiental.
 
-**Authors:** Artur Miguel Leite, Gabriel Faria Costa, Gustavo Henrique Guimarães Martins Garcia, Isadora Ribeiro Silva, Kayck Pimenta Pereira and Luiz Carlos de Almeida Rodrigues.
+[Leia a publicação](https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica)
 
-<a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">Read the publication ↗</a>
+### Maratonas de programação
 
-### Programming competitions
+Participação em **duas maratonas de programação** durante o evento SETC, com desafios de raciocínio lógico e resolução de problemas.
 
-Participated in **two programming marathons** during the SETC event — experiences involving logical reasoning and problem-solving under programming challenges.
-
-## GitHub analytics
-
-The dashboard below is generated from public repository data by a workflow in this repository. It updates automatically every week and can also be run manually from the **Actions** tab.
+## Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="GitHub analytics dashboard showing repository, star, language and size statistics" />
+
+<img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="Estatísticas dos repositórios públicos de Artur Leite" />
+
 </div>
 
-<sub>Language distribution reflects detected source-code bytes in public repositories; it is not a measure of proficiency. Repository metrics can change as projects are updated.</sub>
+<sub>Os dados refletem os repositórios públicos e podem mudar conforme eles são atualizados. Distribuição de linguagens não representa nível de proficiência.</sub>
 
-## Connect
+## Contato
 
 <div align="center">
 
-<a href="https://github.com/arturmleite">GitHub · @arturmleite</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
+**Vamos conversar sobre tecnologia, aprendizado e oportunidades de colaboração?**
+
 <a href="mailto:arturleite.dev@gmail.com">arturleite.dev@gmail.com</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/arturmleite">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://arturmleite.github.io/arturmleite/">Portfólio</a>
 
-<br /><br />
+</div>
 
-<sub>Curiosity in thought. Discipline in practice. Purpose in what I build.</sub>
+---
 
+<div align="center">
+  <sub>Aprender com curiosidade. Evoluir com consistência. Construir com propósito.</sub>
 </div>
