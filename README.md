@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — Software development, data and artificial intelligence" />
+<img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — Software, Data and AI" />
 
 <p>
   <a href="#about">ABOUT</a> &nbsp;·&nbsp;
   <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
-  <a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
-  <a href="#research">RESEARCH</a> &nbsp;·&nbsp;
-  <a href="#github-insights">GITHUB</a>
+  <a href="#featured-projects">PROJECTS</a> &nbsp;·&nbsp;
+  <a href="#research--achievements">RESEARCH</a> &nbsp;·&nbsp;
+  <a href="#github-analytics">GITHUB ANALYTICS</a>
 </p>
 
-<a href="https://github.com/arturmleite?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-111D2E?style=for-the-badge&logo=github&logoColor=8CC8FF" alt="Explore GitHub repositories" /></a>
-<a href="mailto:arthurleite3232@icloud.com"><img src="https://img.shields.io/badge/CONTACT-111D2E?style=for-the-badge&logo=maildotru&logoColor=54D6DF" alt="Contact by email" /></a>
+<a href="https://github.com/arturmleite?tab=repositories">Explore repositories ↗</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:arthurleite3232@icloud.com">Contact ↗</a>
 
 </div>
 
@@ -19,91 +20,81 @@
 
 ## About
 
-I'm **Artur Leite**, an **IT Technician graduate** building my foundations in software development while exploring the connections between **software engineering, data science and artificial intelligence**.
+I'm **Artur Leite**, an **IT Technician graduate** building a path across software development, data science and artificial intelligence.
 
-My current public work is rooted in Java and programming fundamentals: object-oriented concepts, control flow, user input and problem-solving. Alongside that foundation, I'm studying Python and expanding my understanding of data analysis and machine learning.
+My public projects currently focus on Java and programming fundamentals: object-oriented concepts, control flow, console applications and problem-solving. I'm also expanding my knowledge of Python, data analysis and machine learning through ongoing study.
 
 I value practical learning, readable code and understanding the reasoning behind a solution — not just getting it to run.
 
-> **My approach:** build a strong foundation, explore with curiosity, and turn knowledge into useful software.
+> **Build a strong foundation. Explore with curiosity. Turn knowledge into useful software.**
 
 ## Toolkit
 
-The categories below distinguish demonstrated work from topics I'm currently exploring.
+The distinction below reflects my public projects and current learning — not professional certifications or claims of advanced proficiency.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Used in public projects
+### Practiced in public projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,git,github&theme=dark" alt="Java, Git and GitHub" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,git,github&theme=dark" alt="Java, Git and GitHub" />
 
-- **Java** — object-oriented programming, console applications and core programming logic.
-- **Git & GitHub** — version control and public project repositories.
+- **Java** — object-oriented programming, console applications and core logic.
+- **Git & GitHub** — version control and public repositories.
 
 </td>
 <td width="50%" valign="top">
 
-### Currently exploring
+### Currently studying
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-</p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
 
 - **Python** — expanding programming practice.
-- **Data analysis** — learning to work with and interpret data.
-- **Machine learning** — an area of ongoing study.
+- **Data analysis** — learning to explore and interpret datasets.
+- **Machine learning** — studying core concepts and applications.
 
 </td>
 </tr>
 </table>
 
-<sub>Tools and study areas are not presented as professional certifications or advanced proficiency.</sub>
+## Featured projects
 
-## Selected work
-
-A focused selection from my public repositories. These projects are learning exercises, presented according to what their documentation and source code demonstrate.
+A selection of real public repositories. Each description is based on the project documentation and implemented functionality.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 — Pet Virtual · Java
+### 01 / Pet Virtual — Java
 
-A terminal-based virtual-pet project created to practise object-oriented programming and state handling.
+A terminal-based virtual pet project built to practise object-oriented programming and state management.
 
-**Implemented interactions**
-- Name a virtual pet.
+**Features**
+- Give the virtual pet a name.
 - Feed, let it sleep or play.
 - Update and display its energy level.
 
-**Concepts demonstrated**
+**Concepts:** Java, classes, objects, methods, Scanner, switch-case and loops.
 
-Java · Classes and objects · Methods · Scanner · switch-case · Loops
-
-<a href="https://github.com/arturmleite/pet-virtual-java"><strong>VIEW REPOSITORY ↗</strong></a>
+<a href="https://github.com/arturmleite/pet-virtual-java"><strong>VIEW PROJECT ↗</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 02 — Number Guessing · Java
+### 02 / Number Guessing — Java
 
-A command-line guessing game. The program generates a number between 1 and 100 and guides the player until the correct guess.
+A command-line game that generates a number from 1 to 100 and guides the player with higher-or-lower hints.
 
-**Implemented interactions**
-- Generate a random number.
-- Read guesses from the console.
-- Give higher-or-lower hints.
-- Count attempts and report the result.
+**Features**
+- Random number generation.
+- Console input and feedback.
+- Higher-or-lower hints.
+- Attempt counter.
 
-**Concepts demonstrated**
+**Concepts:** Java, Random, Scanner, conditionals and while loops.
 
-Java · Random · Scanner · Conditionals · while loop
-
-<a href="https://github.com/arturmleite/palpite-java"><strong>VIEW REPOSITORY ↗</strong></a>
+<a href="https://github.com/arturmleite/palpite-java"><strong>VIEW PROJECT ↗</strong></a>
 
 </td>
 </tr>
@@ -111,8 +102,6 @@ Java · Random · Scanner · Conditionals · while loop
 
 <details>
 <summary><strong>More repositories — programming fundamentals</strong></summary>
-
-These repositories document additional exercises in sequential, conditional and repetition structures.
 
 - [Sequential structures](https://github.com/arturmleite/exercises-sequential-structures)
 - [Conditional exercises](https://github.com/arturmleite/exercises-if-else)
@@ -127,50 +116,41 @@ These repositories document additional exercises in sequential, conditional and 
 
 </details>
 
-## Research
+## Research & achievements
 
-<div align="center">
-  <img src="https://img.shields.io/badge/IFMG_COM_CIÊNCIA-MAY_2026-14243A?style=for-the-badge&logo=readthedocs&logoColor=8CC8FF" alt="IFMG com Ciência, May 2026" />
-</div>
+### Published scientific article
 
-### Jogo das Tartarugas: Gamificação e Cultura Oceânica frente às Mudanças Climáticas
+**Jogo das Tartarugas: Gamificação e Cultura Oceânica frente às Mudanças Climáticas**
 
-Co-authored article published in **IFMG com Ciência** in May 2026.
-
-The publication addresses ocean literacy in the context of climate change and presents gamification as part of an educational approach to the topic. It represents an academic experience connecting technology, education and environmental awareness.
+Co-authored article published in *IFMG com Ciência* in May 2026. The work connects gamification, ocean literacy and environmental education.
 
 **Authors:** Artur Miguel Leite, Gabriel Faria Costa, Gustavo Henrique Guimarães Martins Garcia, Isadora Ribeiro Silva, Kayck Pimenta Pereira and Luiz Carlos de Almeida Rodrigues.
 
-<p align="center">
-  <a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">
-    <img src="https://img.shields.io/badge/READ_THE_PUBLICATION-0D2138?style=for-the-badge&logo=bookstack&logoColor=54D6DF" alt="Read the scientific publication" />
-  </a>
-</p>
+<a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">Read the publication ↗</a>
 
-### Other academic experiences
+### Programming competitions
 
-- **Programming competitions** — participated in two programming marathons during the SETC event.
-- **Education** — completed technical education in Information Technology.
+Participated in **two programming marathons** during the SETC event — experiences involving logical reasoning and problem-solving under programming challenges.
 
-## GitHub insights
+## GitHub analytics
+
+The dashboard below is generated from public repository data by a workflow in this repository. It updates automatically every week and can also be run manually from the **Actions** tab.
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arturmleite&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79B8FF&text_color=C9D1D9&icon_color=56D4DD&rank_icon=github" alt="GitHub profile statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturmleite&layout=compact&hide_border=true&bg_color=0D1117&title_color=79B8FF&text_color=C9D1D9&langs_count=6" alt="Most used languages across public repositories" />
-
+  <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="GitHub analytics dashboard showing repository, star, language and size statistics" />
 </div>
 
-<sub>These cards are generated by a third-party service and may occasionally be unavailable. Repository language statistics describe detected code, not proficiency.</sub>
+<sub>Language distribution reflects detected source-code bytes in public repositories; it is not a measure of proficiency. Repository metrics can change as projects are updated.</sub>
 
 ## Connect
 
 <div align="center">
 
-<a href="https://github.com/arturmleite"><img src="https://img.shields.io/badge/GitHub-arturmleite-111D2E?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub profile" /></a>
-<a href="mailto:arthurleite3232@icloud.com"><img src="https://img.shields.io/badge/EMAIL-arthurleite3232%40icloud.com-111D2E?style=for-the-badge&logo=icloud&logoColor=54D6DF" alt="Email Artur Leite" /></a>
+<a href="https://github.com/arturmleite">GitHub · @arturmleite</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:arthurleite3232@icloud.com">arthurleite3232@icloud.com</a>
 
-<br />
+<br /><br />
 
 <sub>Curiosity in thought. Discipline in practice. Purpose in what I build.</sub>
 
