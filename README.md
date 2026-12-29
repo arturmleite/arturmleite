@@ -53,17 +53,7 @@ Artigo desenvolvido em coautoria e publicado na *IFMG com Ciência*, em maio de 
 
 ### Maratonas de programação
 
-Participei de **duas maratonas de programação** durante o evento SETC, com desafios voltados ao raciocínio lógico e à resolução de problemas.
-
-## Atividade no GitHub
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="Estatísticas dos repositórios públicos de Artur Leite" />
-
-</div>
-
-<sub>Estatísticas referentes aos repositórios públicos. Os dados podem variar conforme a atividade da conta; a distribuição de linguagens não indica, por si só, proficiência.</sub>
+Participei de **duas maratonas de programação**, com desafios voltados ao raciocínio lógico e à resolução de problemas.
 
 ## Contato
 
