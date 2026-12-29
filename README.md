@@ -9,7 +9,7 @@
   <a href="#github-analytics">GITHUB ANALYTICS</a>
 </p>
 
-<a href="https://arturmleite.github.io/">Personal portfolio ↗</a>
+<a href="https://arturmleite.github.io/arturmleite/">Personal portfolio ↗</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/arturmleite?tab=repositories">Explore repositories ↗</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -23,7 +23,7 @@
 
 I'm **Artur Leite**, an **IT Technician graduate** building a path across software development, data science and artificial intelligence.
 
-My public projects currently focus on Java and programming fundamentals: object-oriented concepts, control flow, console applications and problem-solving. I'm also expanding my knowledge of Python, data analysis and machine learning through ongoing study.
+I'm building my foundation in software development and programming fundamentals. I'm also expanding my knowledge of Python, data analysis and machine learning through ongoing study.
 
 I value practical learning, readable code and understanding the reasoning behind a solution — not just getting it to run.
 
@@ -59,28 +59,6 @@ The distinction below reflects my public projects and current learning — not p
 </tr>
 </table>
 
-<a href="https://github.com/arturmleite/palpite-java"><strong>VIEW PROJECT ↗</strong></a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>More repositories — programming fundamentals</strong></summary>
-
-- [Sequential structures](https://github.com/arturmleite/exercises-sequential-structures)
-- [Conditional exercises](https://github.com/arturmleite/exercises-if-else)
-- [While-loop exercises](https://github.com/arturmleite/exercises-structure-while)
-- [Conditional clauses](https://github.com/arturmleite/conditionals-if-clauses)
-- [Ternary conditional](https://github.com/arturmleite/condicional-ternaria)
-- [Repetitive structures](https://github.com/arturmleite/repetitive-structure-while)
-- [Optional syntax](https://github.com/arturmleite/optional-sintaxe)
-- [Math functions](https://github.com/arturmleite/math-functions)
-- [Products](https://github.com/arturmleite/products)
-- [Attribute commands](https://github.com/arturmleite/attribute-commands)
-
-</details>
-
 ## Research & achievements
 
 ### Published scientific article
@@ -113,7 +91,7 @@ The dashboard below is generated from public repository data by a workflow in th
 
 <a href="https://github.com/arturmleite">GitHub · @arturmleite</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:arthurleite3232@icloud.com">arthurleite3232@icloud.com</a>
+<a href="mailto:arturleite.dev@gmail.com">arturleite.dev@gmail.com</a>
 
 <br /><br />
 
