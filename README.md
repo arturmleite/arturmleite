@@ -1,56 +1,64 @@
 
-<!--
-  GitHub Profile README — Artur Leite
-  Mantenha os projetos e tecnologias alinhados ao que você realmente desenvolveu.
--->
-
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,45:14213D,100:1F6FEB&text=ARTUR%20LEITE&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%E2%80%A2%20DATA%20SCIENCE%20%E2%80%A2%20MACHINE%20LEARNING&descAlignY=61&descSize=14"
-    width="100%"
-    alt="Artur Leite — Desenvolvimento de Software, Ciência de Dados e Machine Learning"
-  />
+  <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/assets/profile-hero.svg" width="100%" alt="Artur Leite — desenvolvimento de software e ciência de dados" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/arturmleite">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es.;Construindo+com+curiosidade+e+fundamento.;Aprendendo+continuamente.+Evoluindo+na+pr%C3%A1tica." alt="Mensagem de apresentação" />
-  </a>
+  <a href="https://github.com/arturmleite?tab=repositories">REPOSITÓRIOS</a>
+  &nbsp;·&nbsp;
+  <a href="#projetos-em-destaque">PROJETOS</a>
+  &nbsp;·&nbsp;
+  <a href="#pesquisa-e-conquistas">PESQUISA</a>
+  &nbsp;·&nbsp;
+  <a href="#contato">CONTATO</a>
 </div>
-
-<p align="center">
-  <a href="https://github.com/arturmleite?tab=repositories">
-    <img src="https://img.shields.io/badge/Projetos-no%20GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Projetos no GitHub" />
-  </a>
-  <a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">
-    <img src="https://img.shields.io/badge/Publica%C3%A7%C3%A3o-IFMG%20com%20Ci%C3%AAncia-1F6FEB?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Publicação científica" />
-  </a>
-</p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Perfil
 
-Sou **Técnico em Informática formado**, com interesse em desenvolvimento de software e na aplicação da tecnologia para resolver problemas concretos.
+Sou **Técnico em Informática formado**, com interesse em engenharia de software e na aplicação de tecnologia para resolver problemas reais. Minha trajetória começou com lógica de programação e desenvolvimento em **Java**, e hoje também direciono meus estudos para **Ciência de Dados, Inteligência Artificial e Machine Learning**.
 
-Minha base de estudos foi construída principalmente com **Java e lógica de programação**. Atualmente, estou ampliando essa trajetória em direção à **Ciência de Dados**, estudando Python, estatística, análise de dados e fundamentos de Machine Learning.
+Valorizo fundamentos sólidos, código legível, resolução estruturada de problemas e aprendizado contínuo. Gosto de transformar conceitos em projetos práticos e de entender não apenas como uma solução funciona, mas também por que ela foi construída daquela maneira.
 
-Acredito em uma evolução profissional baseada em fundamentos sólidos, prática constante e disposição para aprender.
+- **Formação:** Técnico em Informática.
+- **Base demonstrada em repositórios públicos:** Java e programação orientada a objetos.
+- **Em aprofundamento:** Python, análise de dados, estatística e fundamentos de Machine Learning.
+- **Experiências acadêmicas:** duas maratonas de programação no evento SETC e coautoria de publicação científica no IFMG com Ciência.
 
-- 🎓 **Formação:** Técnico em Informática.
-- 💻 **Base técnica:** Java, orientação a objetos e fundamentos de desenvolvimento.
-- 📊 **Direcionamento atual:** Ciência de Dados e Machine Learning.
-- 🏁 **Experiências:** participação em duas maratonas de programação durante a SETC.
-- 📚 **Produção acadêmica:** coautoria de artigo publicado na revista *IFMG com Ciência*.
+## Projetos em destaque
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>01 / Pet Virtual em Java</h3>
+        <p>Aplicação de terminal inspirada em um pet virtual. O usuário informa o nome do pet e escolhe ações para alimentar, colocar para dormir ou brincar.</p>
+        <p><strong>Implementação:</strong> estado de energia inicial, limites mínimo e máximo, métodos para cada ação, encapsulamento e menu iterativo com <code>do-while</code> e <code>switch</code>.</p>
+        <p><sub>Java · POO · Console</sub></p>
+        <a href="https://github.com/arturmleite/pet-virtual-java">VER REPOSITÓRIO ↗</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arturmleite/pet-virtual-java/blob/main/tomagochiulianio/src/tamagochiuliano.java">VER CÓDIGO ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <h3>02 / Jogo de Adivinhação</h3>
+        <p>Jogo de terminal no qual o programa sorteia um número de 1 a 100 e orienta o jogador com dicas de maior ou menor até acertar.</p>
+        <p><strong>Implementação:</strong> geração de número aleatório, leitura de entrada, contagem de tentativas e fluxo condicional dentro de um laço.</p>
+        <p><sub>Java · Random · Scanner</sub></p>
+        <a href="https://github.com/arturmleite/palpite-java">VER REPOSITÓRIO ↗</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arturmleite/palpite-java/blob/main/Main.java">VER CÓDIGO ↗</a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <details>
-  <summary><strong>📂 Ver exercícios de fundamentos em Java</strong></summary>
-
-  <br />
+  <summary><strong>Explorar exercícios de fundamentos em Java</strong></summary>
 
   **Estruturas sequenciais**
   - [Exercícios sequenciais](https://github.com/arturmleite/exercises-sequential-structures)
-  - [Formatação e produtos](https://github.com/arturmleite/products)
+  - [Formatação e dados de produtos](https://github.com/arturmleite/products)
   - [Funções matemáticas](https://github.com/arturmleite/math-functions)
   - [Comandos de atribuição](https://github.com/arturmleite/attribute-commands)
 
@@ -65,76 +73,64 @@ Acredito em uma evolução profissional baseada em fundamentos sólidos, prátic
   - [Estruturas repetitivas](https://github.com/arturmleite/repetitive-structure-while)
 </details>
 
-## 🔬 Publicação científica
+## Stack & aprendizado
 
-### Jogo das Tartarugas: Gamificação e Cultura Oceânica
+A separação abaixo evita confundir tecnologias presentes nos repositórios com ferramentas em fase de estudo.
 
-Participei da produção do artigo **“Jogo das Tartarugas: Gamificação e Cultura Oceânica”**, publicado na revista *IFMG com Ciência*. O trabalho explora a gamificação como recurso para educação e conscientização sobre a cultura oceânica.
-
-<p>
-  <a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">
-    <img src="https://img.shields.io/badge/LER%20ARTIGO-Acessar%20publica%C3%A7%C3%A3o-1F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Ler artigo científico" />
-  </a>
-</p>
-
-## 🧰 Tecnologias e ferramentas
-
-Organizei as tecnologias por contexto para deixar claro o que faz parte da minha base e o que está em desenvolvimento.
-
-**Base de estudos e desenvolvimento**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,git,github,vscode" alt="Java, Spring, Git, GitHub e Visual Studio Code" />
-</p>
-
-**Contato com outras tecnologias**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,react,mysql" alt="JavaScript, React e MySQL" />
-</p>
-
-**Em aprofundamento**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
-</p>
-
-**Trilha de aprendizagem atual:** Python, análise e visualização de dados, estatística e fundamentos de Machine Learning.
-
-## 🎯 Objetivo profissional
-
-Quero integrar equipes nas quais possa contribuir, aprender com desafios reais e desenvolver soluções de qualidade. Tenho interesse em oportunidades ligadas a **desenvolvimento de software, dados e tecnologia**, com direcionamento crescente para Ciência de Dados.
-
-## 📫 Contato
+| Área | Tecnologias | Contexto |
+|---|---|---|
+| **Programação** | Java | Linguagem identificada nos projetos públicos |
+| **Desenvolvimento** | POO, Git e GitHub | Prática em exercícios e projetos versionados |
+| **Contato acadêmico** | JavaScript, React, MySQL | Tecnologias já exploradas em atividades práticas |
+| **Estudos atuais** | Python, estatística e análise de dados | Trilha de aprofundamento |
+| **Próximo passo** | Machine Learning e IA | Fundamentos em desenvolvimento |
 
 <p align="center">
-  <a href="https://github.com/arturmleite">
-    <img src="https://img.shields.io/badge/GitHub-Artur%20Leite-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Adicione LinkedIn e e-mail profissional quando quiser divulgar esses contatos publicamente. -->
+  <img src="https://skillicons.dev/icons?i=java,git,github,python&theme=dark" alt="Java, Git, GitHub e Python" />
 </p>
+
+<sub>Java é a tecnologia comprovada pelos repositórios públicos destacados. Python aparece como foco de estudo, não como experiência profissional consolidada.</sub>
+
+## Pesquisa e conquistas
+
+### Publicação científica · IFMG com Ciência
+
+**Jogo das Tartarugas: Gamificação e Cultura Oceânica**
+
+Coautoria de artigo publicado na revista *IFMG com Ciência*. O trabalho explora a gamificação como recurso para educação e conscientização sobre a cultura oceânica, aproximando tecnologia, aprendizagem e impacto social.
+
+<div align="center">
+  <a href="https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica">
+    <img src="https://img.shields.io/badge/IFMG%20COM%20CI%C3%8ANCIA-LER%20PUBLICA%C3%87%C3%83O-1F6FEB?style=for-the-badge&labelColor=161B22" alt="Ler artigo publicado no IFMG com Ciência" />
+  </a>
+</div>
+
+### Maratonas de programação · SETC
+
+Participação em **duas maratonas de programação** durante o evento SETC — experiências acadêmicas voltadas à lógica, resolução de problemas e desenvolvimento de soluções sob desafios de programação.
+
+## Atividade no GitHub
+
+Este perfil utiliza um cartão SVG gerado pelo **GitHub Actions** e armazenado neste próprio repositório. A geração ocorre diariamente e também pode ser iniciada manualmente.
+
+<div align="center">
+  <a href="https://github.com/arturmleite/arturmleite/actions/workflows/update-stats.yml">
+    <img src="https://raw.githubusercontent.com/arturmleite/arturmleite/main/images/userstats.svg" width="100%" alt="Resumo de estatísticas públicas do GitHub" />
+  </a>
+</div>
+
+<sub>O gráfico nativo de contribuições do GitHub também pode ser consultado diretamente no perfil. As estatísticas refletem apenas os dados públicos disponibilizados pelo GitHub.</sub>
+
+## Contato
+
+<div align="center">
+  <a href="https://github.com/arturmleite">
+    <img src="https://img.shields.io/badge/GitHub-Artur%20Leite-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de Artur Leite no GitHub" />
+  </a>
+</div>
 
 ---
 
 <div align="center">
-  <h3>📈 GitHub em números</h3>
-
-  <img
-    height="170"
-    src="https://github-stats-extended.vercel.app/api?username=arturmleite&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
-    alt="Estatísticas do GitHub de Artur"
-  />
-
-  <img
-    height="170"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=arturmleite&layout=compact&hide_border=true&theme=github_dark&langs_count=8"
-    alt="Linguagens mais utilizadas"
-  />
-</div>
-
-<div align="center">
-  <br />
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animação do gráfico de contribuições do GitHub" width="100%" />
-  <br />
-  <sub>Conhecimento se constrói com prática, consistência e colaboração.</sub>
+  <sub>Construindo com consistência. Aprendendo com cada projeto. Evoluindo com propósito.</sub>
 </div>
