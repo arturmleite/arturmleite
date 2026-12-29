@@ -38,7 +38,7 @@ The distinction below reflects my public projects and current learning — not p
 
 ### Practiced in public projects
 
-<img src="https://skillicons.dev/icons?i=java,git,github&theme=dark" alt="Java, Git and GitHub" />
+**Java** &nbsp;·&nbsp; **Git** &nbsp;·&nbsp; **GitHub**
 
 - **Java** — object-oriented programming, console applications and core logic.
 - **Git & GitHub** — version control and public repositories.
@@ -48,7 +48,7 @@ The distinction below reflects my public projects and current learning — not p
 
 ### Currently studying
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+**Python** &nbsp;·&nbsp; **Data analysis** &nbsp;·&nbsp; **Machine learning**
 
 - **Python** — expanding programming practice.
 - **Data analysis** — learning to explore and interpret datasets.
