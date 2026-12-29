@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">GitHub analytics dashboard initializing</title><desc id="desc">The dashboard will be populated by the first GitHub Actions run.</desc>
+<rect width="1200" height="760" rx="20" fill="#0D1117"/>
+<text x="60" y="80" fill="#39D0D8" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">GITHUB / PUBLIC REPOSITORY INSIGHTS</text>
+<text x="60" y="130" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="30" font-weight="700">Your live dashboard is being prepared.</text>
+<rect x="60" y="180" width="1080" height="500" rx="18" fill="#161B22" stroke="#30363D"/>
+<text x="100" y="270" fill="#58A6FF" font-family="Arial,sans-serif" font-size="22" font-weight="700">First analytics run pending</text>
+<text x="100" y="320" fill="#8B949E" font-family="Arial,sans-serif" font-size="17">The workflow will collect public repository metrics and replace this screen automatically.</text>
+<text x="100" y="370" fill="#8B949E" font-family="Arial,sans-serif" font-size="15">Open the repository's Actions tab and run “Update GitHub analytics” once to populate it.</text>
+<text x="100" y="620" fill="#39D0D8" font-family="Arial,sans-serif" font-size="13">JAVA  /  DATA  /  SOFTWARE DEVELOPMENT</text>
+</svg>
