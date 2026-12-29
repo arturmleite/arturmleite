@@ -13,7 +13,7 @@
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/arturmleite?tab=repositories">Explore repositories ↗</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:arthurleite3232@icloud.com">Contact ↗</a>
+<a href="mailto:arturleite.dev@gmail.com">Contact ↗</a>
 
 </div>
 
