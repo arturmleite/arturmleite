@@ -60,42 +60,6 @@ The distinction below reflects my public projects and current learning — not p
 </tr>
 </table>
 
-## Featured projects
-
-A selection of real public repositories. Each description is based on the project documentation and implemented functionality.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / Pet Virtual — Java
-
-A terminal-based virtual pet project built to practise object-oriented programming and state management.
-
-**Features**
-- Give the virtual pet a name.
-- Feed, let it sleep or play.
-- Update and display its energy level.
-
-**Concepts:** Java, classes, objects, methods, Scanner, switch-case and loops.
-
-<a href="https://github.com/arturmleite/pet-virtual-java"><strong>VIEW PROJECT ↗</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / Number Guessing — Java
-
-A command-line game that generates a number from 1 to 100 and guides the player with higher-or-lower hints.
-
-**Features**
-- Random number generation.
-- Console input and feedback.
-- Higher-or-lower hints.
-- Attempt counter.
-
-**Concepts:** Java, Random, Scanner, conditionals and while loops.
-
 <a href="https://github.com/arturmleite/palpite-java"><strong>VIEW PROJECT ↗</strong></a>
 
 </td>
