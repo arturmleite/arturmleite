@@ -5,11 +5,11 @@
 <p>
   <a href="https://arturmleite.github.io/arturmleite/">PORTFÓLIO</a>
   &nbsp;·&nbsp;
-  <a href="#sobre-mim">SOBRE</a>
+  <a href="#sobre">SOBRE</a>
   &nbsp;·&nbsp;
-  <a href="#tecnologias-e-estudos">TECNOLOGIAS</a>
+  <a href="#tecnologias">TECNOLOGIAS</a>
   &nbsp;·&nbsp;
-  <a href="#pesquisa-e-conquistas">PESQUISA</a>
+  <a href="#publicações-e-conquistas">PUBLICAÇÕES</a>
   &nbsp;·&nbsp;
   <a href="#contato">CONTATO</a>
 </p>
@@ -18,44 +18,44 @@
   <img src="https://img.shields.io/badge/GitHub-arturmleite-181717?style=for-the-badge&logo=github" alt="GitHub @arturmleite" />
 </a>
 <a href="mailto:arturleite.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-0A7B55?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail de contato" />
+  <img src="https://img.shields.io/badge/Email-Contato-0A7B55?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail de contato" />
 </a>
 
 </div>
 
 ---
 
-## Sobre mim
+## Sobre
 
-Olá! Eu sou **Artur Leite**, formado como **Técnico em Informática** e interessado em desenvolvimento de software, dados e inteligência artificial.
+Olá! Sou **Artur Leite**, Técnico em Informática, interessado em desenvolvimento de software, ciência de dados e inteligência artificial.
 
-Estou construindo minha base em programação por meio de estudo contínuo e prática. Tenho explorado principalmente Java e fundamentos de desenvolvimento, enquanto amplio meus conhecimentos em Python, análise de dados e machine learning.
+Atualmente, venho aprofundando meus conhecimentos em programação por meio de estudos e projetos práticos. Meu foco inclui **Java e fundamentos de desenvolvimento**, além de explorar **Python, análise de dados e machine learning**.
 
-Acredito em aprender com consistência, escrever código claro e entender o problema antes de buscar uma solução.
+Valorizo o aprendizado contínuo, a resolução estruturada de problemas e a escrita de código claro e organizado. Utilizo este espaço para compartilhar projetos, exercícios e minha evolução como desenvolvedor.
 
-## Tecnologias e estudos
+## Tecnologias
 
-| Em prática | Em aprendizado |
+| Em prática | Em desenvolvimento |
 |:--|:--|
-| **Java** · **Git** · **GitHub** | **Python** · **Análise de dados** · **Machine learning** |
+| Java · Git · GitHub | Python · Análise de dados · Machine learning |
 
-> Esta seção representa meu momento atual de aprendizado, não uma lista de certificações ou níveis profissionais.
+<sub>As tecnologias estão organizadas de acordo com meu foco atual de estudo e prática; esta lista não representa certificações ou níveis formais de proficiência.</sub>
 
-## Pesquisa e conquistas
+## Publicações e conquistas
 
-### Publicação
+### Publicação acadêmica
 
 **Jogo das Tartarugas: Gamificação e Cultura Oceânica frente às Mudanças Climáticas**
 
-Artigo em coautoria publicado na *IFMG com Ciência*, em maio de 2026. O trabalho relaciona gamificação, cultura oceânica e educação ambiental.
+Artigo desenvolvido em coautoria e publicado na *IFMG com Ciência*, em maio de 2026. O trabalho aborda a relação entre gamificação, cultura oceânica e educação ambiental.
 
-[Leia a publicação](https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica)
+[**Acessar publicação**](https://ciencia.bambui.ifmg.edu.br/index.php/maio-2026-2/jogo-das-tartarugas-gamificacao-e-cultura-oceanica)
 
 ### Maratonas de programação
 
-Participação em **duas maratonas de programação** durante o evento SETC, com desafios de raciocínio lógico e resolução de problemas.
+Participei de **duas maratonas de programação** durante o evento SETC, com desafios voltados ao raciocínio lógico e à resolução de problemas.
 
-## Estatísticas do GitHub
+## Atividade no GitHub
 
 <div align="center">
 
@@ -63,13 +63,13 @@ Participação em **duas maratonas de programação** durante o evento SETC, com
 
 </div>
 
-<sub>Os dados refletem os repositórios públicos e podem mudar conforme eles são atualizados. Distribuição de linguagens não representa nível de proficiência.</sub>
+<sub>Estatísticas referentes aos repositórios públicos. Os dados podem variar conforme a atividade da conta; a distribuição de linguagens não indica, por si só, proficiência.</sub>
 
 ## Contato
 
 <div align="center">
 
-**Vamos conversar sobre tecnologia, aprendizado e oportunidades de colaboração?**
+Estou aberto a trocar experiências, conversar sobre tecnologia e conhecer oportunidades de colaboração.
 
 <a href="mailto:arturleite.dev@gmail.com">arturleite.dev@gmail.com</a>
 &nbsp;·&nbsp;
@@ -82,5 +82,5 @@ Participação em **duas maratonas de programação** durante o evento SETC, com
 ---
 
 <div align="center">
-  <sub>Aprender com curiosidade. Evoluir com consistência. Construir com propósito.</sub>
+  <sub>Aprender continuamente. Resolver problemas. Construir com propósito.</sub>
 </div>
