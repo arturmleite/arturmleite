@@ -5,7 +5,6 @@
 <p>
   <a href="#about">ABOUT</a> &nbsp;·&nbsp;
   <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">PROJECTS</a> &nbsp;·&nbsp;
   <a href="#research--achievements">RESEARCH</a> &nbsp;·&nbsp;
   <a href="#github-analytics">GITHUB ANALYTICS</a>
 </p>
