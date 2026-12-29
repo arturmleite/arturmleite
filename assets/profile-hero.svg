@@ -1,42 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
-  <title id="title">Artur Leite — Software, Data and AI</title>
-  <desc id="desc">A modern dark developer portfolio banner with editorial typography and a clean data-inspired dashboard motif.</desc>
+  <title id="title">Artur Leite — Desenvolvimento e tecnologia</title>
+  <desc id="desc">Banner minimalista em tons escuros e azul, com o nome Artur Leite e uma breve apresentação.</desc>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8B949E" stroke-opacity=".09"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="1" stop-color="#090D12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4C9AFF"/>
+      <stop offset="1" stop-color="#7BB8FF"/>
+    </linearGradient>
   </defs>
-  <rect width="1280" height="430" rx="22" fill="#0D1117"/>
-  <rect width="1280" height="430" rx="22" fill="url(#grid)"/>
-  <circle cx="1045" cy="205" r="260" fill="#161B22"/>
-  <circle cx="1045" cy="205" r="210" fill="none" stroke="#58A6FF" stroke-opacity=".14"/>
-  <circle cx="1045" cy="205" r="160" fill="none" stroke="#39D0D8" stroke-opacity=".12"/>
-  <g fill="none" stroke="#58A6FF" stroke-opacity=".55" stroke-width="1.5">
-    <path d="M805 82H925L965 122H1128M795 170H910L950 130H1160M810 270H930L975 225H1170M850 345H960L1000 305H1175"/>
+  <rect width="1280" height="430" rx="18" fill="url(#bg)"/>
+  <path d="M0 112H290L360 42H650" fill="none" stroke="#3977B9" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M1280 320H1120L1045 395H780" fill="none" stroke="#3977B9" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M0 128H284L354 58H650" fill="none" stroke="#3977B9" stroke-opacity=".12" stroke-width="1"/>
+  <path d="M1280 304H1128L1053 379H780" fill="none" stroke="#3977B9" stroke-opacity=".12" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="112" y="190" fill="#F4F7FB" font-size="66" font-weight="700" letter-spacing="-1.8">Artur Leite</text>
+    <text x="116" y="239" fill="#AAB6C4" font-size="17" letter-spacing="3.2">DESENVOLVIMENTO  ·  TECNOLOGIA  ·  APRENDIZADO</text>
+    <rect x="116" y="274" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="116" y="320" fill="#D5DDE6" font-size="22">Construindo soluções com código e curiosidade.</text>
   </g>
-  <g fill="#58A6FF">
-    <circle cx="805" cy="82" r="4"/><circle cx="1128" cy="122" r="4"/><circle cx="795" cy="170" r="4"/><circle cx="1160" cy="130" r="4"/>
-    <circle cx="810" cy="270" r="4"/><circle cx="1170" cy="225" r="4"/><circle cx="850" cy="345" r="4"/>
+  <g transform="translate(1010 215)" fill="none" stroke="#6EA8E8" stroke-width="2" stroke-opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-48 -42L-82 0L-48 42M48 -42L82 0L48 42"/>
+    <path d="M15 -58L-15 58" stroke="#A8C8F0" stroke-opacity=".72"/>
   </g>
-  <g transform="translate(900 75)">
-    <rect width="290" height="278" rx="16" fill="#161B22" stroke="#30363D"/>
-    <text x="22" y="34" fill="#8B949E" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">CURRENT DIRECTION</text>
-    <circle cx="26" cy="77" r="4" fill="#58A6FF"/><text x="42" y="82" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16">Software development</text>
-    <circle cx="26" cy="119" r="4" fill="#39D0D8"/><text x="42" y="124" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16">Data science</text>
-    <circle cx="26" cy="161" r="4" fill="#A5B4FC"/><text x="42" y="166" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16">Artificial intelligence</text>
-    <path d="M22 194H268" stroke="#30363D"/>
-    <text x="22" y="224" fill="#8B949E" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LEARN  /  BUILD  /  IMPROVE</text>
-    <g fill="none" stroke="#39D0D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M22 254L62 254L78 241L98 249L118 226L140 241L160 234L181 240L201 218L222 231L245 219L268 224"/>
-    </g>
-  </g>
-  <g font-family="Arial,sans-serif">
-    <text x="82" y="105" fill="#39D0D8" font-size="12" font-weight="700" letter-spacing="3.5">DEVELOPER PORTFOLIO</text>
-    <text x="76" y="207" fill="#F0F6FC" font-family="Georgia,'Times New Roman',serif" font-size="82" letter-spacing="-3">Artur Leite</text>
-    <rect x="82" y="235" width="78" height="4" rx="2" fill="#58A6FF"/>
-    <text x="82" y="285" fill="#F0F6FC" font-size="23">Software  ·  Data  ·  AI</text>
-    <text x="82" y="327" fill="#8B949E" font-size="16">Building strong foundations. Exploring intelligent solutions.</text>
-    <text x="82" y="382" fill="#8B949E" font-size="11" letter-spacing="2.4">JAVA  /  PROBLEM SOLVING  /  CONTINUOUS LEARNING</text>
-  </g>
-  <rect x="1" y="1" width="1278" height="428" rx="21" fill="none" stroke="#30363D"/>
+  <rect x=".75" y=".75" width="1278.5" height="428.5" rx="17.25" fill="none" stroke="#263442"/>
 </svg>
